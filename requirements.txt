@@ -1,0 +1,7 @@
+
+# TransMiRoute AI
+# No requiere instalar paquetes externos.
+# Utiliza bibliotecas estándar de Python:
+# - heapq: búsqueda de costo uniforme.
+# - json: lectura de la base de conocimiento.
+# - unittest: pruebas automáticas.

@@ -1,0 +1,69 @@
+
+{
+    "sistema": "TransMilenio de Bogota",
+    "tipo": "Red academica simplificada",
+    "estaciones": [
+      {
+        "id": "portal_usme",
+        "nombre": "Portal Usme",
+        "troncal": "Caracas Sur"
+      },
+      {
+        "id": "molinos",
+        "nombre": "Molinos",
+        "troncal": "Caracas Sur"
+      },
+      {
+        "id": "consuelo",
+        "nombre": "Consuelo",
+        "troncal": "Caracas Sur"
+      },
+      {
+        "id": "socorro",
+        "nombre": "Socorro",
+        "troncal": "Caracas Sur"
+      },
+      {
+        "id": "santa_lucia",
+        "nombre": "Santa Lucia",
+        "troncal": "Caracas Sur"
+      },
+      {
+        "id": "restrepo",
+        "nombre": "Restrepo",
+        "troncal": "Caracas Sur"
+      },
+      {
+        "id": "olaya",
+        "nombre": "Olaya",
+        "troncal": "Caracas Sur"
+      },
+      {
+        "id": "hortua",
+        "nombre": "Hortua",
+        "troncal": "Caracas"
+      },
+      {
+        "id": "hospital",
+        "nombre": "Hospital",
+        "troncal": "Caracas"
+      },
+      {
+        "id": "avenida_jimenez",
+        "nombre": "Avenida Jimenez",
+        "troncal": "Caracas"
+      }
+    ],
+    "conexiones": [
+      ["portal_usme", "molinos", 2],
+      ["molinos", "consuelo", 2],
+      ["consuelo", "socorro", 2],
+      ["socorro", "santa_lucia", 2],
+      ["santa_lucia", "restrepo", 2],
+      ["restrepo", "olaya", 2],
+      ["olaya", "hortua", 2],
+      ["hortua", "hospital", 2],
+      ["hospital", "avenida_jimenez", 2]
+    ]
+  }
+  
