@@ -1,14 +1,21 @@
 
+
 import sys
 import unittest
 from pathlib import Path
 
-# Permite importar el módulo ubicado en src.
+# Identifica la carpeta principal del proyecto.
 ROOT_DIR = Path(__file__).resolve().parents[1]
-SRC_DIR = ROOT_DIR / "src"
-sys.path.insert(0, str(SRC_DIR))
+sys.path.insert(0, str(ROOT_DIR))
 
-from modelo_supervisado import load_data, train_model, FEATURES, TARGET
+# Importa el modelo desde la carpeta src.
+from src.modelo_supervisado import (
+    load_data,
+    train_model,
+    FEATURES,
+    TARGET
+)
+
 
 
 class TestModeloSupervisado(unittest.TestCase):
